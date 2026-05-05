@@ -1,0 +1,6 @@
+.git
+.idea
+.vscode
+src
+wallet/*.tmp
+target/*.original
